@@ -28,7 +28,7 @@ flutter run
 
 ## Project Structure
 
-```
+```text
 lib/
 ├── core/           # Theme, services (Hive, OCR, router)
 ├── features/       # Feature modules (auth, dashboard, timetable, etc.)
